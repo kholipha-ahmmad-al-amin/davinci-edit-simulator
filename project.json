@@ -1,0 +1,17 @@
+{
+  "number": 485,
+  "name": "davinci-edit-simulator",
+  "title": "DaVinci Edit Simulator",
+  "niche": "short explainer edit plan",
+  "target_user": "video editors",
+  "primary_skill": "DaVinci Resolve",
+  "secondary_skills": "Simulator, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "compare scenarios under explicit assumptions for short explainer edit plan.",
+  "input_data": "scenario parameters",
+  "expected_output": "scenario table and chart",
+  "uniqueness": "Domain davinci-edit addresses short explainer edit plan; workflow simulator uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 49,
+  "workflow_index": 5
+}
